@@ -33,9 +33,9 @@ function log(...a) { console.log(new Date().toISOString(), ...a); }
 function sp(req) { return new URLSearchParams((req.url || "").split("?")[1] || ""); }
 function isoNow() { return new Date().toISOString(); }
 function shortUA(req) { return ((req.headers["user-agent"] || "") + "").slice(0, 60); }
-function openLog(req) { return `${SITE} OPEN {"t":"${sp(req).get("t") || "none"}","ua":"${shortUA(req)}","ts":"${isoNow()}"}`; }
+function openLog(req) { return `OPEN ${SITE} {"t":"${sp(req).get("t") || "none"}","ua":"${shortUA(req)}","ts":"${isoNow()}"}`; }
 function clickLog(req, qs) {
-  return `${SITE} CLICK {"c":"${qs.get("utm_content") || "none"}","path":"${(req.url || "").split("?")[0]}","ua":"${shortUA(req)}","ip":"${((req.socket && req.socket.remoteAddress) || "") + ""}","ref":"${((req.headers["referer"] || "") + "").slice(0, 80)}","ts":"${isoNow()}"}`;
+  return `CLICK ${SITE} {"c":"${qs.get("utm_content") || "none"}","path":"${(req.url || "").split("?")[0]}","ua":"${shortUA(req)}","ip":"${((req.socket && req.socket.remoteAddress) || "") + ""}","ref":"${((req.headers["referer"] || "") + "").slice(0, 80)}","ts":"${isoNow()}"}`;
 }
 
 // Form submissions: POST /contact with name, email, message fields (form-urlencoded).
