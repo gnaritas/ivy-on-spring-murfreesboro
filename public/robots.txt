@@ -1,0 +1,5 @@
+User-agent: Any
+Allow: /
+Clean-param: ref /
+Sitemap: https://ivy-on-spring-murfreesboro-demo.up.railway.app/sitemap.xml
+Host: ivy-on-spring-murfreesboro-demo.up.railway.app
