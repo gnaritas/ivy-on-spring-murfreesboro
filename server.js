@@ -49,6 +49,7 @@ async function handleContact(req, res) {
     const email = (f.get("email") || "").trim().slice(0, 160);
     const message = (f.get("message") || "").trim().slice(0, 4000);
     if (!name || !message) { res.writeHead(400, { "Content-Type": "text/html; charset=utf-8" }); return res.end("Missing name or message"); }
+    console.log("CONTACT " + SITE + " " + JSON.stringify({ name, phone: (f.get("phone") || "").slice(0, 60), email, message: message.slice(0, 300), t: new Date().toISOString() }));
     const txt = `From: ${name} <${email || "not provided"}>\n\n${message}\n\n— sent via the Ivy on Spring site`;
     try {
       if (!BREVO_KEY) throw new Error("missing BREVO_API_KEY");
@@ -64,10 +65,10 @@ async function handleContact(req, res) {
         }),
       });
       if (!r.ok) { const e = await r.text(); throw new Error(`brevo ${r.status} ${e.slice(0, 300)}`); }
-      log(`MAILSENT ${SITE} from ${email || "no-email"} bytes=${txt.length} dryrun=${RELAY_TO ? "false" : "true"}`);
+      console.log("MAILSENT " + SITE + " from " + (email || "no-email") + " bytes=" + txt.length + " dryrun=" + (RELAY_TO ? "false" : "true"));
       res.writeHead(303, { Location: "/thanks" }); res.end();
     } catch (e) {
-      log(`MAILERR ${e.message}`);
+      console.log("MAILERR " + SITE + " " + e.message);
       res.writeHead(502, { "Content-Type": "text/html; charset=utf-8" });
       res.end("<!DOCTYPE html><html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"noindex, nofollow\"><title>Note not sent — Ivy on Spring</title></head><body style=\"font-family:Georgia,serif;background:#16301F;color:#F4EFE2;max-width:620px;margin:8vh auto;padding:0 22px;line-height:1.6\"><h1>Note not sent</h1><p style=\"color:#BCD0AF\">Something went wrong on our side. Please try again, or call or come by the shop on East State Street.</p><p><a style=\"color:#BCD0AF\" href=\"/\">Back to the home page</a></p></body></html>");
     }
@@ -78,14 +79,14 @@ function serveStatic(req, res) {
   let urlPath = decodeURIComponent((req.url || "/").split("?")[0]);
   if (urlPath === "/open") {
     const q = sp(req);
-    log(openLog(req));
+    console.log(openLog(req));
     res.writeHead(200, { "Content-Type": "image/gif", "Cache-Control": "no-store, max-age=0" });
     return res.end(fs.readFileSync(path.join(PUB, "pixel.gif")));
   }
   if (urlPath === "/healthz") { res.writeHead(200, { "Content-Type": "application/json" }); return res.end(JSON.stringify({ ok: true, site: SITE })); }
   if (urlPath === "/pixel.gif") { res.writeHead(200, { "Content-Type": "image/gif", "Cache-Control": "no-store, max-width=0" }); return res.end(fs.readFileSync(path.join(PUB, "pixel.gif"))); }
   const qs = sp(req);
-  if (qs.get("utm_content") || [...qs.keys()].some(k => k.startsWith("utm_"))) log(clickLog(req, qs));
+  if (qs.get("utm_content") || [...qs.keys()].some(k => k.startsWith("utm_"))) console.log(clickLog(req, qs));
   let file = path.join(PUB, urlPath);
   if (urlPath.endsWith("/")) file = path.join(PUB, urlPath.slice(0, -1) + ".html");
   else if (!path.extname(file)) file = file + ".html";
