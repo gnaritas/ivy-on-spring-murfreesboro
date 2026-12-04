@@ -1,0 +1,68 @@
+{
+ "slug": "ivy-on-spring-murfreesboro",
+ "biz": "Ivy on Spring",
+ "matched_name": "Ivy on Spring",
+ "matched_addr": "203 East State Street, Murfreesboro, TN, United States",
+ "source": "facebook-page+instagram-grid",
+ "source_detail": "FB Page 'Ivy on Spring' (id 61575290849884, Page\u00b7Coffee shop, 1.1K followers, addr+phone match card facts) logged-out render 2026-12-04; IG @ivyonspring anonymous grid render. IG post permalinks not exposed logged-out \u2014 CDN URLs ride below. GBP: shop_photos.py search NOMATCH (ov=0.00, registry 13289 name-nopid) \u2014 one cheap attempt, no grind, per card order fell to FB/IG sources 1-2.",
+ "excluded": [
+  {
+   "f": "fb-02",
+   "why": "hand-drawn poster w/ Starbucks-style roundel \u2014 different-business logo element"
+  },
+  {
+   "f": "fb-05",
+   "why": "jar labels read FRENCH QUARTER \u2014 different branding in frame"
+  },
+  {
+   "f": "ig-00",
+   "why": "text-only event poster graphic (Vendor Pop-Up Dec 5), not a photo"
+  },
+  {
+   "f": "ig-09",
+   "why": "weakest candidate (Yankees cap logo); kept 4 stronger"
+  }
+ ],
+ "vision_check": "all 4 shot via contact-sheet vision pass 2026-12-04; no other business name/signage in frame; fb-01 + ig-04 carry visible 'Ivy on Spring' sign/branding",
+ "harvested": "2026-12-04T03:01:01-0800",
+ "count": 4,
+ "photos": [
+  {
+   "file": "photo-1.jpg",
+   "url": "https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/937225601_2227171611562851_267269932968889272_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=rvJ7VS6qTb8Q7kNvwEglrWK&_nc_oc=AdqiLjkNsoWNhd4Hh-YPfeeIf_jZ9-Invv2WFKIPrOG6LmA9gYQ9MuxUxBt9fIvr1RQHvCiEvPhTJE--o-lcDJgt&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&_nc_gid=SWF-I3IgwuGRrf00OSNxWw&_nc_ss=7b789&_nc_ct=FQQ1Ciw8FQoVDAAAAA&oh=00_AQUtzSrJ4adKQntI1Js9Zd2EsrGd2GS-3wPn-r88Vp6SNw&oe=6B18898F",
+   "bytes": 31562,
+   "w": 360,
+   "h": 640,
+   "sha256": "ebd6d930c3923418",
+   "note": "IG @ivyonspring grid \u2014 staff at register, chalkboard menu boards, white counter sign reads 'Ivy on Spring'"
+  },
+  {
+   "file": "photo-2.jpg",
+   "url": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/936487041_2375369219887468_6563800436115160156_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=y6hyAR6_lVsQ7kNvwFrYCHn&_nc_oc=AdpbmQrtSjhDEYasmkQS8LdIRBLRy3-I-7X7pdadeDIOpR9OIi3eTaznIPOuxrO5d12jD27Wxeei8yNxy8vq4JM9&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=SWF-I3IgwuGRrf00OSNxWw&_nc_ss=7b789&_nc_ct=FQQ1Ciw8FQoVDAAAAA&oh=00_AQWqnOMLaQD3jZ_32BhMs99gqsqM82LvvLyfHiKhfeUR2w&oe=6B186E78",
+   "bytes": 27684,
+   "w": 360,
+   "h": 640,
+   "sha256": "edc2a0d49c8a21d5",
+   "note": "IG @ivyonspring grid \u2014 steamed milk poured from steel pitcher into cream cup, latte art forming"
+  },
+  {
+   "file": "photo-3.jpg",
+   "url": "https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/914439014_1504236954854777_1452369096178729087_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=vI82C0bUX1wQ7kNvwEBPxms&_nc_oc=AdrHllZNgaPJp99vww93G2BCYUu9dHbfuUfJd0tqWvRELvwPHvxx9g8N_2km3z4U25pxJbUTqzq-vcZO6q7bqeut&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&_nc_gid=SWF-I3IgwuGRrf00OSNxWw&_nc_ss=7b789&_nc_ct=FQQ1Ciw8FQoVDAAAAA&oh=00_AQVLUfBNPIT-7GXhrcq25u4GhCgWMdtGtdsav7TFEL6Jow&oe=6B1859B8",
+   "bytes": 46078,
+   "w": 360,
+   "h": 640,
+   "sha256": "cbe7a8aaa766441e",
+   "note": "IG @ivyonspring grid \u2014 espresso machine close-up, two stainless milk pitchers on drip tray"
+  },
+  {
+   "file": "photo-4.jpg",
+   "url": "https://scontent-sea5-1.xx.fbcdn.net/v/t51.82787-15/940347546_17943739698396969_849891682427055993_n.jpg?stp=dst-jpg_tt6&cstp=mx1536x1536&ctp=s552x414&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=714c7a&_nc_ohc=i16RJJ3BH2gQ7kNvwE8SlHP&_nc_oc=AdoWnb0ofcOcj5l7aUr_LexnFT7nd5_yb5ci-ox-o-7vmuM1hMZVmQp2RMUFnkP34sR9mMNo4Zx116X_lyYaQmEC&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=jVfzNOS_2eY8i5VsGYryoQ&_nc_ss=7b389&oh=00_AQVKHC94t2hXgLi7snnwosLvbj-7hPeF9U1Y9Ty9MWApIw&oe=6B187B54",
+   "bytes": 41536,
+   "w": 414,
+   "h": 414,
+   "sha256": "e6da8fd0e3468685",
+   "note": "FB page photos (61575290849884) \u2014 boutique shelving: greeting cards, books, framed Ivy on Spring sign top-center"
+  }
+ ],
+ "press_note": "WGNS ribbon-cut press photos excluded per card (not shop-own)"
+}
