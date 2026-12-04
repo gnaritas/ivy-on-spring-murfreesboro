@@ -21,6 +21,10 @@
   {
    "f": "ig-09",
    "why": "weakest candidate (Yankees cap logo); kept 4 stronger"
+  },
+  {
+   "f": "fb-01",
+   "why": "framed sign reads 'Heart and Home Treasures' (heart+house logo) \u2014 different business name in frame, brick-barrel rule; swapped out same run 2026-12-04, web search found no public Murfreesboro shop by that name (likely vendor/section sign)"
   }
  ],
  "vision_check": "all 4 shot via contact-sheet vision pass 2026-12-04; no other business name/signage in frame; fb-01 + ig-04 carry visible 'Ivy on Spring' sign/branding",
@@ -56,13 +60,14 @@
   },
   {
    "file": "photo-4.jpg",
-   "url": "https://scontent-sea5-1.xx.fbcdn.net/v/t51.82787-15/940347546_17943739698396969_849891682427055993_n.jpg?stp=dst-jpg_tt6&cstp=mx1536x1536&ctp=s552x414&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=714c7a&_nc_ohc=i16RJJ3BH2gQ7kNvwE8SlHP&_nc_oc=AdoWnb0ofcOcj5l7aUr_LexnFT7nd5_yb5ci-ox-o-7vmuM1hMZVmQp2RMUFnkP34sR9mMNo4Zx116X_lyYaQmEC&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=jVfzNOS_2eY8i5VsGYryoQ&_nc_ss=7b389&oh=00_AQVKHC94t2hXgLi7snnwosLvbj-7hPeF9U1Y9Ty9MWApIw&oe=6B187B54",
-   "bytes": 41536,
+   "url": "https://scontent-sea5-1.xx.fbcdn.net/v/t51.82787-15/941155846_17943739968396969_4589529622111419471_n.jpg?stp=dst-jpg_tt6&cstp=mx1536x1536&ctp=s552x414&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=714c7a&_nc_ohc=TJQLlJPxHQsQ7kNvwGdBh3M&_nc_oc=AdqrDlwc-kahuF4yQOlF5w_P9430oQ5m-k0LqZRlP_xsV008oyPFJ0fhaM0BwBNURZFCYAcYyUwIglMh7RLvYDbZ&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=jVfzNOS_2eY8i5VsGYryoQ&_nc_ss=7b389&oh=00_AQViFlH6L3oRp07HmgPU7G-dOa4DfCBpfrz4Wd4-Pz9rrw&oe=6B185E26",
+   "bytes": 50421,
    "w": 414,
    "h": 414,
-   "sha256": "e6da8fd0e3468685",
-   "note": "FB page photos (61575290849884) \u2014 boutique shelving: greeting cards, books, framed Ivy on Spring sign top-center"
+   "sha256": "9b29b3486aea0b84",
+   "note": "FB page photos (61575290849884) \u2014 boutique shelving: towel rack, jewelry displays, gift bags; no business name in frame (contact-sheet vision pass 2026-12-04)"
   }
  ],
- "press_note": "WGNS ribbon-cut press photos excluded per card (not shop-own)"
+ "press_note": "WGNS ribbon-cut press photos excluded per card (not shop-own)",
+ "swap_note": "photo-4 originally fb-01-book_quilt (940347546\u2026); replaced by fb-03-towel_rack_jewelry (941155846\u2026) after 3x-zoom vision read 'Heart and Home Treasures' sign"
 }
