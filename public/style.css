@@ -38,7 +38,8 @@ header.site{background:var(--ivy-deep);color:var(--cream);border-bottom:1px soli
 .btn.fill:hover{background:#fff}
 .btn.ghost{border:1.5px solid rgba(244,239,226,.55);color:var(--cream);background:transparent}
 .btn.ghost:hover{border-color:var(--cream)}
-.on-light .btn.ghost,.band.light .btn.ghost,.band.paper .btn.ghost,.utilwrap .btn.ghost{border-color:var(--sage);color:var(--ivy)}
+.on-light .btn.ghost,.band.light .btn.ghost,.band.paper .btn.ghost,.band.darker .btn.ghost{border-color:var(--sage);color:var(--ivy)}
+.on-light .btn.ghost:hover,.band.light .btn.ghost:hover,.band.paper .btn.ghost:hover,.band.darker .btn.ghost:hover{border-color:var(--ivy);color:var(--ivy)}
 .btn.chip{padding:9px 18px;font-size:13.5px;background:var(--berry);color:var(--cream)}
 .btn.chip:hover{background:var(--berry-2)}
 
